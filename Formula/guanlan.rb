@@ -3,8 +3,8 @@ class Guanlan < Formula
 
   desc "China-aware source and platform router for AI agents"
   homepage "https://github.com/shenyangs/Guanlan"
-  url "https://files.pythonhosted.org/packages/54/23/fce54850f304ae7c7b83055f1f9bf8f8f4677acf24bff08ce6b8bedd7874/guanlan-0.10.14.tar.gz"
-  sha256 "69710d2517f15f743da5c3215bbfeb9767392fa721e2362fb3039c9e06ad8d8c"
+  url "https://files.pythonhosted.org/packages/77/77/4a3ff0e8d948437435bb98327ed0c3447219101946e619ea3da3a0d28d6d/guanlan-0.10.15.tar.gz"
+  sha256 "fecbc84063f389c79a380b6d5c23227aaeb0e819eaacd02e97d7a5f280266385"
   license "MIT"
 
   depends_on "python@3.12"
